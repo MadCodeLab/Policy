@@ -58,6 +58,11 @@ Official static privacy policies, terms of service, and app-ads.txt publisher de
   - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/duallaneswitcher-vi.html)
   - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/duallaneswitcher.html)
   - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/duallaneswitcher-vi.html)
+- **Critter Lane Flow** (`com.h2qglobal.critterlaneflow` on iOS, `com.studio.critterflow.critter_lane_flow` on Android)
+  - [Privacy Policy (English)](https://madcodelab.github.io/Policy/privacy/critterlaneflow.html)
+  - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/critterlaneflow-vi.html)
+  - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/critterlaneflow.html)
+  - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/critterlaneflow-vi.html)
 - [AdMob app-ads.txt for all apps](https://h2qglobal.com/app-ads.txt)
 
 ## Deployment via GitHub Pages
