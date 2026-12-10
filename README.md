@@ -63,6 +63,11 @@ Official static privacy policies, terms of service, and app-ads.txt publisher de
   - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/critterlaneflow-vi.html)
   - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/critterlaneflow.html)
   - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/critterlaneflow-vi.html)
+- **Peek & Find** (`com.h2qglobal.peekfind`)
+  - [Privacy Policy (English)](https://madcodelab.github.io/Policy/privacy/peekfind.html)
+  - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/peekfind-vi.html)
+  - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/peekfind.html)
+  - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/peekfind-vi.html)
 - [AdMob app-ads.txt for all apps](https://h2qglobal.com/app-ads.txt)
 
 ## Deployment via GitHub Pages
