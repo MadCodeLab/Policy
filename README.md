@@ -48,6 +48,11 @@ Official static privacy policies, terms of service, and app-ads.txt publisher de
   - [App Store listing](https://apps.apple.com/us/app/twinbeat-neon-hop/id6835357599)
   - Privacy Policy (English): `https://madcodelab.github.io/Policy/privacy/twinbeat.html`
   - Privacy Policy (Tiếng Việt): `https://madcodelab.github.io/Policy/privacy/twinbeat-vi.html`
+- **Stack Evolution** (`com.madcodelab.stackevolution`)
+  - [Privacy Policy (English)](https://madcodelab.github.io/Policy/privacy/stackevolution.html)
+  - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/stackevolution-vi.html)
+  - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/stackevolution.html)
+  - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/stackevolution-vi.html)
 - **Sky Steps** (`com.h2qglobal.skysteps`)
   - [Privacy Policy (English)](https://madcodelab.github.io/Policy/privacy/skysteps.html)
   - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/skysteps-vi.html)
@@ -68,6 +73,11 @@ Official static privacy policies, terms of service, and app-ads.txt publisher de
   - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/peekfind-vi.html)
   - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/peekfind.html)
   - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/peekfind-vi.html)
+- **Mochi's Cozy Tidy** (`com.h2qglobal.mochiscozytidy`)
+  - [Privacy Policy (English)](https://madcodelab.github.io/Policy/privacy/mochiscozytidy.html)
+  - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/mochiscozytidy-vi.html)
+  - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/mochiscozytidy.html)
+  - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/mochiscozytidy-vi.html)
 - [AdMob app-ads.txt for all apps](https://h2qglobal.com/app-ads.txt)
 
 ## Deployment via GitHub Pages
