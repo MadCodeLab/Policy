@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - KaPooom | MadCodeLab</title>
+  <meta name="description" content="Official Privacy Policy for KaPooom (KaPooom!) real-time tactical tank battle mobile game (com.madcodelab.kapooom), developed and published by MadCodeLab.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="panel">
+      <div class="top-bar">
+        <div class="breadcrumb">
+          <a href="../index.html">← All MadCodeLab Policies</a>
+        </div>
+        <div class="lang-switch">
+          <a href="kapooom.html" class="active">English</a>
+          <a href="kapooom-vi.html">Tiếng Việt</a>
+          <a href="../terms/kapooom.html">Terms</a>
+          <a href="kapooom-delete-account.html">Account Deletion</a>
+        </div>
+      </div>
+
+      <h1>Privacy Policy for KaPooom</h1>
+      <p class="muted">Effective Date: December 29, 2026 &bull; Last Updated: December 29, 2026 &bull; Version: 1.0.0</p>
+
+      <div class="badges-bar">
+        <span class="badge badge-green">✓ Zero Behavioral Ad Tracking</span>
+        <span class="badge badge-blue">✓ Server-Authoritative Fair Play</span>
+        <span class="badge badge-amber">🔒 GDPR, CCPA &amp; Store Policy Compliant</span>
+      </div>
+
+      <p class="lead">
+        At <strong>MadCodeLab</strong> ("we", "our", or "us"), we respect your privacy and are committed to protecting your personal data with transparency and strong security practices. This Privacy Policy explains what information we collect, how we use and protect it, and how you can exercise your privacy and account deletion rights when playing <strong>KaPooom</strong> (also styled as <strong>KaPooom!</strong> / <strong>KaPooom Mobile</strong>) on Android and iOS devices.
+      </p>
+
+      <table>
+        <tr><th>Application Title</th><td><strong>KaPooom</strong> (Real-Time Tactical Tank Battle &amp; Arena Action Game)</td></tr>
+        <tr><th>Package Name (Android)</th><td><code>com.madcodelab.kapooom</code></td></tr>
+        <tr><th>Bundle Identifier (iOS)</th><td><code>com.madcodelab.kapooom</code></td></tr>
+        <tr><th>Developer / Data Controller</th><td><strong>MadCodeLab</strong></td></tr>
+        <tr><th>Privacy &amp; Legal Email</th><td><a href="mailto:madcodelab68@gmail.com">madcodelab68@gmail.com</a></td></tr>
+        <tr><th>Player Support &amp; Mail Sender</th><td><a href="mailto:support@madcodelab.com">support@madcodelab.com</a></td></tr>
+        <tr><th>Official Website</th><td><a href="https://blog.madcodelab.com" target="_blank" rel="noopener">https://blog.madcodelab.com</a></td></tr>
+        <tr><th>Authoritative Game API</th><td><code>https://api-kapooom.madcodelab.cloud</code></td></tr>
+        <tr><th>Account Deletion Portal</th><td><a href="kapooom-delete-account.html">https://madcodelab.github.io/Policy/privacy/kapooom-delete-account.html</a></td></tr>
+      </table>
+
+      <h2>1. Policy Scope &amp; Availability</h2>
+      <p>
+        This Privacy Policy applies exclusively to the <strong>KaPooom</strong> mobile game client, its official email confirmation and authentication links (<code>kapooom://auth/confirmed</code> and Android <code>intent://auth/confirmed</code>), and its online backend services operated by MadCodeLab. This document is hosted at a publicly accessible URL linked from our Google Play Store listing, Apple App Store product page, and developer legal portal.
+      </p>
+
+      <h2>2. Information We Collect &amp; Process</h2>
+      <p>
+        KaPooom follows the principle of <strong>data minimization</strong>. We only collect and process data required to authenticate your account, run real-time multiplayer matches, synchronize progression and inventory, verify optional purchases, and keep gameplay fair and secure.
+      </p>
+
+      <h3>A. Account &amp; Authentication Data</h3>
+      <ul>
+        <li><strong>Guest Device Identifier (Unlinked Play):</strong> If you play as a Guest before linking an account, the app generates or submits a pseudonymous <code>device_id</code> so the server can restore your Guest profile. Once you link an email address or supported sign-in provider, the Guest <code>device_id</code> binding is cleared (set to <code>NULL</code>) on your account record.</li>
+        <li><strong>Email Address:</strong> Collected when you register or link an Email account so you can sign in across devices, verify ownership via confirmation links, and reset forgotten passwords via 6-digit one-time passcodes (OTP, expiring after 10 minutes). Automated transactional emails are sent from <code>support@madcodelab.com</code>.</li>
+        <li><strong>Cryptographic Password Protection:</strong> Passwords are never stored in plain text. Every password is salted and hashed using the memory-hard <strong>Argon2id</strong> algorithm (PHC format) and verified with constant-time comparison. Neither MadCodeLab staff nor third parties can read your password.</li>
+        <li><strong>Optional Third-Party Sign-In (OAuth / OIDC):</strong> Where enabled on your platform build, if you choose to sign in or link your account with <strong>Google</strong>, <strong>Apple</strong>, or <strong>Facebook</strong>, we process the verified provider identity token (<code>subject</code> identifier and email address if shared by the provider) solely to authenticate and link your KaPooom account. We do not request your social media contacts, posts, or private messages.</li>
+        <li><strong>Player Display Name &amp; Internal Player ID:</strong> A randomly assigned UUID (<code>player_id</code>) and an in-game nickname chosen by you to appear in battles, match scoreboards, leaderboards, and Friend searches. Do not use your real legal name or personal contact details as your display name.</li>
+      </ul>
+
+      <h3>B. Authoritative Gameplay, Progression &amp; Social State</h3>
+      <p>
+        Because KaPooom provides online real-time matches (Casual 3v3, Ranked 3v3, Team 5v5, Control Point, Base Assault, Practice, and Boss Co-op) alongside persistent progression, our servers store:
+      </p>
+      <ul>
+        <li><strong>Tank Roster &amp; Loadouts:</strong> Unlocked tanks (across the 36-tank roster), tank levels, upgrade steps, shards, mastery XP, equipped skins, Halos, Crystals, Helpers, Tech modules, and campaign squad configurations.</li>
+        <li><strong>Economy &amp; Virtual Ledger:</strong> Virtual balances (Gold, Core Crystals, Universal Shards), atomic currency transaction ledger entries (with idempotency keys to prevent duplicate grants), daily/weekly/lifetime shop limits, chest openings, Battle Pass (Free &amp; Elite) progress, Season Rank milestones, Quests, and In-Game Mail.</li>
+        <li><strong>Matchmaking, Rankings &amp; Campaign Records:</strong> ELO rating, Season Rank progress, Campaign stage completions, energy refills, match history summaries, and Leaderboard standings.</li>
+        <li><strong>Friends System Data:</strong> Pending, accepted, or declined friend requests and established Friend links between Player IDs.</li>
+      </ul>
+
+      <h3>C. Financial &amp; In-App Purchase (IAP) Verification</h3>
+      <p>
+        Optional in-app purchases (such as the Starter Pack, Core Crystal packs, and supply bundles) are processed exclusively by <strong>Google Play Billing</strong> (Android) or <strong>Apple StoreKit 2 / In-App Purchase</strong> (iOS).
+      </p>
+      <ul>
+        <li><strong>Zero Payment Card Access:</strong> MadCodeLab <strong>never</strong> collects, receives, processes, or stores credit/debit card numbers, bank account numbers, or billing addresses.</li>
+        <li><strong>Server-Side Receipt Verification Only:</strong> Our backend records only the platform type (<code>android</code>/<code>ios</code>), external transaction ID, product/SKU identifier, USD price cents reference, granted item summary, idempotency key, and a cryptographic hash of the raw receipt (<code>raw_receipt_hash</code>) to verify authenticity, prevent duplicate fulfillment, and reconcile refunds.</li>
+      </ul>
+
+      <h3>D. Technical Security, Network &amp; Diagnostic Logs</h3>
+      <ul>
+        <li><strong>Connection Metadata &amp; Rate Limiting:</strong> When communicating with <code>api-kapooom.madcodelab.cloud</code>, our server processes your IP address transiently for authentication rate limiting, brute-force protection, DDoS mitigation, WebSocket session security, and real-time match transport.</li>
+        <li><strong>Operational Metrics:</strong> Aggregated server health and latency metrics (excluding passwords and tokens) help us maintain match stability and fix bugs.</li>
+      </ul>
+
+      <h3>E. Local On-Device Storage</h3>
+      <ul>
+        <li><strong>Session Credentials &amp; Settings:</strong> Your signed JWT access token, revocable refresh token, selected server URL, audio/mute preference, auto-aim preference, and language choice (English or Vietnamese) are stored inside the operating system's private application sandbox on your device (<code>KaPooomClean</code> custom user directory).</li>
+      </ul>
+
+      <h2>3. Information We Do NOT Collect &amp; Device Permissions</h2>
+      <div class="callout success">
+        <p><strong>Strict Permission Minimization:</strong> On Android, KaPooom requests only <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>. On iOS, KaPooom requests no sensitive hardware or tracking permissions.</p>
+        <p>The application <strong>DOES NOT</strong> request access to, and never collects data from, your <strong>Camera, Microphone, Photo Gallery, Contacts/Address Book, SMS/Call Logs, Calendar, Health Sensors, or Precise GPS Location</strong>.</p>
+      </div>
+      <ul>
+        <li><strong>No Third-Party Ad Networks or Behavioral Tracking:</strong> KaPooom does <strong>not</strong> integrate advertising SDKs (such as AdMob or Appodeal), does <strong>not</strong> integrate third-party behavioral analytics or crash-tracking SDKs, does <strong>not</strong> track you across other apps or websites (no IDFA/GAID cross-app profiling), and does <strong>not</strong> sell your personal information to data brokers.</li>
+        <li><strong>No Unsolicited Marketing:</strong> Email addresses are used strictly for account authentication, verification, password recovery, and critical account/service notices.</li>
+      </ul>
+
+      <h2>4. Legal Bases for Processing (GDPR / UK GDPR / International Laws)</h2>
+      <p>Where required by applicable data protection law (including the GDPR, UK GDPR, and Vietnam's data protection regulations), we process personal data under the following legal bases:</p>
+      <ul>
+        <li><strong>Performance of a Contract (GDPR Art. 6(1)(b)):</strong> Operating your account, real-time matches, progression sync, Friend list, and IAP receipt fulfillment.</li>
+        <li><strong>Legitimate Interests (GDPR Art. 6(1)(f)):</strong> Transient IP rate limiting, anti-cheat validation, currency ledger integrity, and network security.</li>
+        <li><strong>Legal Obligations (GDPR Art. 6(1)(c)):</strong> Retaining minimal non-personal transaction audit records where mandated by tax, accounting, or anti-fraud laws.</li>
+        <li><strong>Consent (GDPR Art. 6(1)(a)):</strong> Optional linking of Email or third-party OAuth providers, which you may discontinue or request deleted at any time.</li>
+      </ul>
+
+      <h2>5. Google Play Data Safety &amp; Apple App Privacy Summary</h2>
+      <p>The table below summarizes how KaPooom aligns with Google Play Data Safety declarations and Apple App Store Privacy Nutrition Labels:</p>
+      <table>
+        <tr>
+          <th>Account Info (Email, OAuth Subject &amp; Player ID)</th>
+          <td><strong>Collected &bull; Not Shared for Marketing.</strong> Used for authentication, email verification, password reset, and cross-device progress sync. Encrypted in transit via HTTPS/TLS. Deletable upon request.</td>
+        </tr>
+        <tr>
+          <th>Device ID (Guest Mode Only)</th>
+          <td><strong>Collected Only for Guest Play &bull; Not Shared for Tracking.</strong> Pseudonymous identifier used to restore unlinked Guest accounts; cleared when linked to Email or OAuth. Not used for advertising or cross-app tracking.</td>
+        </tr>
+        <tr>
+          <th>Display Name, Match History &amp; Progression</th>
+          <td><strong>Collected &bull; Visible In-Game Only.</strong> Display name, tank loadout, ELO/Season Rank, match history, and leaderboard stats appear inside game features (match scoreboards, rankings, Friend search). Never sold externally.</td>
+        </tr>
+        <tr>
+          <th>Purchase History (If IAP Used)</th>
+          <td><strong>Collected (Order ID, SKU &amp; Receipt Hash) &bull; Not Shared.</strong> Used strictly to verify purchases and prevent fraud. Card/bank data is handled solely by Google Play Billing or Apple StoreKit 2.</td>
+        </tr>
+        <tr>
+          <th>IP Address &amp; Diagnostics</th>
+          <td><strong>Processed Ephemerally &bull; Not Shared.</strong> Used for API rate limiting, WebSocket/match connectivity, and server health monitoring.</td>
+        </tr>
+        <tr>
+          <th>Location, Contacts, Media, Audio &amp; Ad Tracking</th>
+          <td><strong>Not Collected.</strong> Zero GPS location, camera, microphone, photos, contacts, or IDFA/GAID tracking data.</td>
+        </tr>
+      </table>
+
+      <h2>6. Public Identifiers, Friends &amp; Community Safety</h2>
+      <p>
+        KaPooom currently offers structured multiplayer and Friend interactions (searching players by display name or ID, sending/accepting/declining Friend requests, and removing Friends). It does <strong>not</strong> currently operate open, unmoderated private text chat, photo/video uploads, or voice chat between players.
+      </p>
+      <p>
+        Because your <strong>Display Name</strong> is visible on leaderboards, match scoreboards, and Friend search results, we enforce naming standards aligned with <strong>Apple App Store Guideline 1.2</strong> and <strong>Google Play User-Generated Content Policies</strong>:
+      </p>
+      <ul>
+        <li>Display names containing profanity, hate speech, sexual content, harassment, threats, personal contact details, or impersonation are strictly prohibited.</li>
+        <li>Players may report offensive display names or abusive conduct to <a href="mailto:madcodelab68@gmail.com">madcodelab68@gmail.com</a> or <a href="mailto:support@madcodelab.com">support@madcodelab.com</a>. Verified violations are reset or suspended within 24 hours.</li>
+      </ul>
+
+      <h2>7. Data Sharing &amp; Infrastructure Processors</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, or trade your personal data. Limited information is processed only by essential service providers acting under strict confidentiality and security safeguards:
+      </p>
+      <ul>
+        <li><strong>Cloud Hosting, Database &amp; Email Relay Infrastructure:</strong> Hosts the authoritative Go game server, PostgreSQL database, Redis cache, and transactional SMTP email service (sending verification links and OTP codes from <code>support@madcodelab.com</code>).</li>
+        <li><strong>Platform Store &amp; Sign-In Operators (Google LLC, Apple Inc., and — if used — Meta Platforms Inc.):</strong> Handle app distribution, native In-App Purchase verification (Google Play Billing / Apple StoreKit 2), and optional OAuth identity token validation under their respective privacy policies.</li>
+        <li><strong>Legal Disclosures:</strong> We may disclose information only when legally compelled by a valid court order or lawful government request, or when necessary to protect player safety, infrastructure integrity, or legal rights.</li>
+      </ul>
+      <p>
+        <strong>International Data Transfers:</strong> KaPooom operates globally, so account and gameplay data may be processed on cloud servers located outside your country of residence with appropriate encryption and security safeguards.
+      </p>
+
+      <h2>8. Data Security Measures</h2>
+      <ul>
+        <li><strong>Encrypted Transport:</strong> All account, progression, store, and WebSocket (<code>WSS</code>) communications use <strong>HTTPS / TLS</strong> encryption. Real-time match transport carries gameplay simulation state only (no passwords, emails, or payment data).</li>
+        <li><strong>Password &amp; Session Hardening:</strong> Argon2id password hashing with unique per-user salts, constant-time verification, short-lived JWT access tokens (15-minute default), revocable refresh tokens (7-day default), and HMAC-signed email language-switch links.</li>
+        <li><strong>Abuse Protection &amp; Ledger Integrity:</strong> Auth endpoint rate limiting, atomic PostgreSQL transactions, idempotency keys for IAP and currency operations, and least-privilege network firewalling.</li>
+      </ul>
+
+      <h2 id="account-deletion">9. Data Retention &amp; Account Deletion Rights</h2>
+      <p>
+        We retain your account and gameplay records while your account remains active. In compliance with <strong>Google Play's Account Deletion Policy</strong> and <strong>Apple App Store Review Guideline 5.1.1(v)</strong>, you may request permanent deletion of your KaPooom account and personal data at any time without reinstalling the app:
+      </p>
+      <ul>
+        <li><strong>Web / Email Deletion Request:</strong> Follow the step-by-step instructions on our <a href="kapooom-delete-account.html"><strong>KaPooom Account &amp; Data Deletion Portal</strong></a> or email <a href="mailto:madcodelab68@gmail.com?subject=KaPooom%20Account%20Deletion%20Request">madcodelab68@gmail.com</a> from your registered email address. (For unlinked Guest accounts, include your Player ID or contact us from the same session details you wish removed.)</li>
+        <li><strong>What Is Deleted &amp; Timeline:</strong> Verified requests are acknowledged within 48 hours and permanently purged within <strong>7 to 30 days</strong>, removing your email/OAuth identity links, Argon2id password hash, active sessions, Guest <code>device_id</code>, display name, tank roster, progression, currency balances, Friend links, and player mail. Automated security/rate-limit logs rotate off within 30–90 days, and non-personal IAP receipt hashes/order IDs are retained solely where mandated by statutory tax, accounting, or fraud-prevention laws.</li>
+        <li><strong>Local Data Removal:</strong> Logging out clears your active device session, and uninstalling KaPooom immediately removes all local cached preferences and tokens from your device.</li>
+      </ul>
+
+      <h2>10. Your Regional Privacy Rights (EEA, UK, California/US &amp; Vietnam)</h2>
+      <p>Depending on your jurisdiction (including GDPR, UK GDPR, California CCPA/CPRA, and Vietnam's Personal Data Protection Decree 13/2023/ND-CP &amp; Personal Data Protection Law), you may have the right to:</p>
+      <ul>
+        <li><strong>Access &amp; Portability:</strong> Request confirmation of what personal data we hold about your account and receive a portable copy.</li>
+        <li><strong>Correction:</strong> Request correction of inaccurate account information or update your password via our reset flow.</li>
+        <li><strong>Erasure / Deletion:</strong> Request permanent deletion of your account and personal data at any time.</li>
+        <li><strong>Objection &amp; Restriction:</strong> Object to or request restriction of specific data processing activities.</li>
+        <li><strong>No "Sale" or Cross-Context "Sharing":</strong> We do not sell or share personal information for cross-context behavioral advertising under CCPA/CPRA, and we do not discriminate against you for exercising your privacy rights.</li>
+      </ul>
+      <p>To exercise any privacy right, email <a href="mailto:madcodelab68@gmail.com">madcodelab68@gmail.com</a>. We respond to verified requests within 30 days (or sooner where required by law).</p>
+
+      <h2>11. Children's Privacy &amp; Age Rating (9+ / 12+)</h2>
+      <p>
+        KaPooom features stylized arcade tank battles and online competitive multiplayer intended for general audiences aged <strong>9 to 12 years and older</strong> (depending on regional rating board classification). It is <strong>not</strong> directed to children under 13 as a Kids Category application.
+      </p>
+      <p>
+        In compliance with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and <strong>GDPR Article 8</strong>, we do not knowingly collect personal information (such as email addresses) from children under 13 (or the applicable age of digital consent in your country) without verifiable parental consent. If you are a parent or guardian and believe your child registered an account without consent, please contact <a href="mailto:madcodelab68@gmail.com">madcodelab68@gmail.com</a> and we will promptly delete the account and associated data.
+      </p>
+
+      <h2>12. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect new gameplay features (such as additional social or store integrations), security improvements, or legal requirements. Updated versions will be posted at this URL with a revised "Last Updated" date, and material changes will be communicated via an in-game notice where appropriate.
+      </p>
+
+      <h2>13. Contact Us</h2>
+      <div class="callout">
+        <p><strong>MadCodeLab — Privacy &amp; Data Protection Team</strong></p>
+        <p><strong>Privacy &amp; Legal Email:</strong> <a href="mailto:madcodelab68@gmail.com">madcodelab68@gmail.com</a></p>
+        <p><strong>Player Support Email:</strong> <a href="mailto:support@madcodelab.com">support@madcodelab.com</a></p>
+        <p><strong>Website:</strong> <a href="https://blog.madcodelab.com" target="_blank" rel="noopener">https://blog.madcodelab.com</a></p>
+      </div>
+
+      <div class="footer">
+        &copy; 2026 MadCodeLab. All rights reserved. &bull; <a href="../index.html">Legal Center</a> &bull; <a href="../terms/kapooom.html">Terms of Service</a> &bull; <a href="kapooom-delete-account.html">Account Deletion</a> &bull; <a href="https://h2qglobal.com/app-ads.txt">app-ads.txt</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
