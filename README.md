@@ -78,6 +78,13 @@ Official static privacy policies, terms of service, and app-ads.txt publisher de
   - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/mochiscozytidy-vi.html)
   - [Terms of Service (English)](https://madcodelab.github.io/Policy/terms/mochiscozytidy.html)
   - [Điều khoản sử dụng (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/mochiscozytidy-vi.html)
+- **KaPooom** (`com.madcodelab.kapooom` — Project `KaPooomClean`):
+  - [Privacy Policy (English)](https://madcodelab.github.io/Policy/privacy/kapooom.html)
+  - [Chính sách quyền riêng tư (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/kapooom-vi.html)
+  - [Account & Data Deletion Portal (English)](https://madcodelab.github.io/Policy/privacy/kapooom-delete-account.html)
+  - [Yêu cầu xóa tài khoản & dữ liệu (Tiếng Việt)](https://madcodelab.github.io/Policy/privacy/kapooom-delete-account-vi.html)
+  - [Terms of Service & EULA (English)](https://madcodelab.github.io/Policy/terms/kapooom.html)
+  - [Điều khoản Dịch vụ & EULA (Tiếng Việt)](https://madcodelab.github.io/Policy/terms/kapooom-vi.html)
 - [AdMob app-ads.txt for all apps](https://h2qglobal.com/app-ads.txt)
 
 ## Deployment via GitHub Pages
@@ -139,6 +146,17 @@ git checkout gh-pages && git merge main --no-edit && git push origin gh-pages &&
 ### TwinBeat
 
 - Use `https://madcodelab.github.io/Policy/privacy/twinbeat.html` in App Store Connect and link to it from the game. The iOS bundle ID is `com.h2qglobal.twinbeat`. Complete App Privacy details for the submitted build, including the Google Mobile Ads and User Messaging Platform behavior.
+
+### KaPooom (`com.madcodelab.kapooom` — Project `KaPooomClean`, 9+ / 12+ Real-Time Tank Battle)
+- **Google Play Store & Apple App Store Privacy Policy URL**: `https://madcodelab.github.io/Policy/privacy/kapooom.html`
+- **Google Play Data Safety — Delete Account URL**: `https://madcodelab.github.io/Policy/privacy/kapooom-delete-account.html`
+- **Terms of Service & EULA URL**: `https://madcodelab.github.io/Policy/terms/kapooom.html`
+- **Data Safety / App Privacy Declarations**:
+  - **Account Info**: Email address, optional OAuth subject (Google/Apple/Facebook where enabled), Display Name, and Player ID (`player_id`) for authentication and progression sync (Argon2id password hashing, HTTPS/TLS encryption, user-deletable via web/email deletion portal).
+  - **Guest Device ID**: Pseudonymous `device_id` used only for unlinked Guest play (detached when linked to Email/OAuth; never used for ad tracking).
+  - **App Activity / Gameplay Progress**: 36-tank roster, loadouts, Campaign, real-time 3v3/5v5/Co-op match history, ELO/Season Rank, Leaderboards, Battle Pass, Mail, and Friends links (`https://api-kapooom.madcodelab.cloud`).
+  - **Financial Info (Optional IAP)**: Platform transaction ID, SKU, and receipt hash only via Google Play Billing / Apple StoreKit 2 (no card/bank data).
+  - **Permissions & Tracking**: Android `INTERNET` and `ACCESS_NETWORK_STATE` only; zero Camera/Microphone/Location/Contacts/Photos permissions; zero ad SDKs or behavioral cross-app tracking.
 
 ## AdMob Verification
 
