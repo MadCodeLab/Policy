@@ -23,12 +23,12 @@
       </div>
 
       <h1>Privacy Policy for KaPooom</h1>
-      <p class="muted">Effective Date: December 29, 2026 &bull; Last Updated: December 29, 2026 &bull; Version: 1.0.0</p>
+      <p class="muted">Effective and updated January 1, 2027 &bull; Version 1.0.1</p>
 
       <div class="badges-bar">
         <span class="badge badge-green">✓ Zero Behavioral Ad Tracking</span>
         <span class="badge badge-blue">✓ Server-Authoritative Fair Play</span>
-        <span class="badge badge-amber">🔒 GDPR, CCPA &amp; Store Policy Compliant</span>
+        <span class="badge badge-amber">Analytics without account IDs</span>
       </div>
 
       <p class="lead">
@@ -54,7 +54,7 @@
 
       <h2>2. Information We Collect &amp; Process</h2>
       <p>
-        KaPooom follows the principle of <strong>data minimization</strong>. We only collect and process data required to authenticate your account, run real-time multiplayer matches, synchronize progression and inventory, verify optional purchases, and keep gameplay fair and secure.
+        KaPooom follows the principle of <strong>data minimization</strong>. We only collect and process data required to authenticate your account, run real-time multiplayer matches, synchronize progression and inventory, verify optional purchases, and keep gameplay fair and secure. We also process limited usage and performance data to help us improve the game.
       </p>
 
       <h3>A. Account &amp; Authentication Data</h3>
@@ -94,16 +94,20 @@
 
       <h3>E. Local On-Device Storage</h3>
       <ul>
-        <li><strong>Session Credentials &amp; Settings:</strong> Your signed JWT access token, revocable refresh token, selected server URL, audio/mute preference, auto-aim preference, and language choice (English or Vietnamese) are stored inside the operating system's private application sandbox on your device (<code>KaPooomClean</code> custom user directory).</li>
+        <li><strong>Session Credentials &amp; Settings:</strong> Your signed JWT access token, revocable refresh token, selected server URL, audio/mute preference, auto-aim preference, and language choice (English or Vietnamese) are stored inside the operating system's private application sandbox on your device (<code>KaPooomClean</code> custom user directory). The last app version used is stored locally on this device to detect updates.</li>
       </ul>
 
+      <h3 id="analytics">F. Game analytics (PostHog)</h3>
+      <p>Starting with version 1.0.1, analytics runs automatically when you open the game on Android or iOS. There is no in-game switch. To object to processing or make a privacy request, contact the privacy email above.</p>
+      <p>KaPooom sends batches of events to PostHog at <code>https://ui-analyze.madcodelab.cloud</code>. We use them to understand which features work well and diagnose slow matches and failed actions. They include app opens, updates and backgrounding, screens viewed, account action outcomes, menu, social and shop interactions, product selected and purchase verification outcome, campaign stage, battle mode, duration and result, connection changes, response times, latency, app version, operating system and timestamps.</p>
+      <p>We generate a random session ID each time the game starts. The service receives the IP address needed for the network connection. We request no IP geolocation or person profiles. No session recording, personal names, emails, player IDs, guest device IDs, passwords, sign-in links, access tokens, transaction IDs or receipts are included in analytics events.</p>
       <h2>3. Information We Do NOT Collect &amp; Device Permissions</h2>
       <div class="callout success">
-        <p><strong>Strict Permission Minimization:</strong> On Android, KaPooom requests only <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>. On iOS, KaPooom requests no sensitive hardware or tracking permissions.</p>
+        <p>The game uses Internet and network state access to connect to the game and purchase services and to send analytics. Analytics requires no additional device permissions.</p>
         <p>The application <strong>DOES NOT</strong> request access to, and never collects data from, your <strong>Camera, Microphone, Photo Gallery, Contacts/Address Book, SMS/Call Logs, Calendar, Health Sensors, or Precise GPS Location</strong>.</p>
       </div>
       <ul>
-        <li><strong>No Third-Party Ad Networks or Behavioral Tracking:</strong> KaPooom does <strong>not</strong> integrate advertising SDKs (such as AdMob or Appodeal), does <strong>not</strong> integrate third-party behavioral analytics or crash-tracking SDKs, does <strong>not</strong> track you across other apps or websites (no IDFA/GAID cross-app profiling), and does <strong>not</strong> sell your personal information to data brokers.</li>
+        <li>We do not use advertising networks or advertising IDs, sell analytics data, or track you across other companies’ apps or websites.</li>
         <li><strong>No Unsolicited Marketing:</strong> Email addresses are used strictly for account authentication, verification, password recovery, and critical account/service notices.</li>
       </ul>
 
@@ -113,7 +117,7 @@
         <li><strong>Performance of a Contract (GDPR Art. 6(1)(b)):</strong> Operating your account, real-time matches, progression sync, Friend list, and IAP receipt fulfillment.</li>
         <li><strong>Legitimate Interests (GDPR Art. 6(1)(f)):</strong> Transient IP rate limiting, anti-cheat validation, currency ledger integrity, and network security.</li>
         <li><strong>Legal Obligations (GDPR Art. 6(1)(c)):</strong> Retaining minimal non-personal transaction audit records where mandated by tax, accounting, or anti-fraud laws.</li>
-        <li><strong>Consent (GDPR Art. 6(1)(a)):</strong> Optional linking of Email or third-party OAuth providers, which you may discontinue or request deleted at any time.</li>
+        <li>We process analytics for our legitimate interest in evaluating features and improving game reliability where permitted by law. You can object as described below. Linking an email address or a third-party sign-in provider is optional.</li>
       </ul>
 
       <h2>5. Google Play Data Safety &amp; Apple App Privacy Summary</h2>
@@ -140,6 +144,10 @@
           <td><strong>Processed Ephemerally &bull; Not Shared.</strong> Used for API rate limiting, WebSocket/match connectivity, and server health monitoring.</td>
         </tr>
         <tr>
+          <th>Analytics without account IDs</th>
+          <td>Product interactions, gameplay, purchase flow and performance data. Collected automatically for analytics. We do not attach your game account or use this data for advertising.</td>
+        </tr>
+        <tr>
           <th>Location, Contacts, Media, Audio &amp; Ad Tracking</th>
           <td><strong>Not Collected.</strong> Zero GPS location, camera, microphone, photos, contacts, or IDFA/GAID tracking data.</td>
         </tr>
@@ -162,6 +170,7 @@
         We do <strong>not</strong> sell, rent, or trade your personal data. Limited information is processed only by essential service providers acting under strict confidentiality and security safeguards:
       </p>
       <ul>
+        <li><strong>PostHog analytics.</strong> MadCodeLab operates the collection endpoint. Our hosting and network providers process the traffic needed to deliver events over HTTPS.</li>
         <li><strong>Cloud Hosting, Database &amp; Email Relay Infrastructure:</strong> Hosts the authoritative Go game server, PostgreSQL database, Redis cache, and transactional SMTP email service (sending verification links and OTP codes from <code>support@madcodelab.com</code>).</li>
         <li><strong>Platform Store &amp; Sign-In Operators (Google LLC, Apple Inc., and — if used — Meta Platforms Inc.):</strong> Handle app distribution, native In-App Purchase verification (Google Play Billing / Apple StoreKit 2), and optional OAuth identity token validation under their respective privacy policies.</li>
         <li><strong>Legal Disclosures:</strong> We may disclose information only when legally compelled by a valid court order or lawful government request, or when necessary to protect player safety, infrastructure integrity, or legal rights.</li>
@@ -178,6 +187,7 @@
       </ul>
 
       <h2 id="account-deletion">9. Data Retention &amp; Account Deletion Rights</h2>
+      <p>We keep analytics events only as long as needed to investigate performance and evaluate game improvements. The in-memory queue is cleared on process exit. Uninstalling the game does not remove events already received. Because session identifiers are random and separate from your account, we may be unable to locate past events from your account details. Contact our privacy email above with any questions.</p>
       <p>
         We retain your account and gameplay records while your account remains active. In compliance with <strong>Google Play's Account Deletion Policy</strong> and <strong>Apple App Store Review Guideline 5.1.1(v)</strong>, you may request permanent deletion of your KaPooom account and personal data at any time without reinstalling the app:
       </p>

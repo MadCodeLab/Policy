@@ -23,12 +23,12 @@
       </div>
 
       <h1>Chính Sách Quyền Riêng Tư KaPooom</h1>
-      <p class="muted">Ngày hiệu lực: 29 tháng 12, 2026 &bull; Cập nhật lần cuối: 29 tháng 12, 2026 &bull; Phiên bản: 1.0.0</p>
+      <p class="muted">Có hiệu lực và cập nhật ngày 1 tháng 1 năm 2027 &bull; Phiên bản 1.0.1</p>
 
       <div class="badges-bar">
         <span class="badge badge-green">✓ Không theo dõi quảng cáo hành vi</span>
         <span class="badge badge-blue">✓ Máy chủ xác thực công bằng</span>
-        <span class="badge badge-amber">🔒 Tuân thủ GDPR, CCPA &amp; Luật BVDLCN</span>
+        <span class="badge badge-amber">Phân tích không gắn tài khoản</span>
       </div>
 
       <p class="lead">
@@ -54,7 +54,7 @@
 
       <h2>2. Thông Tin Chúng Tôi Thu Thập &amp; Xử Lý</h2>
       <p>
-        KaPooom tuân thủ nguyên tắc <strong>tối thiểu hóa dữ liệu</strong>. Chúng tôi chỉ xử lý dữ liệu thật sự cần thiết để xác thực tài khoản, vận hành trận đấu trực tuyến thời gian thực, đồng bộ tiến trình &amp; kho đồ, xác minh giao dịch mua hàng trong ứng dụng và bảo vệ môi trường chơi công bằng.
+        KaPooom tuân thủ nguyên tắc <strong>tối thiểu hóa dữ liệu</strong>. Chúng tôi chỉ xử lý dữ liệu thật sự cần thiết để xác thực tài khoản, vận hành trận đấu trực tuyến thời gian thực, đồng bộ tiến trình &amp; kho đồ, xác minh giao dịch mua hàng trong ứng dụng và bảo vệ môi trường chơi công bằng. Chúng tôi cũng xử lý một số dữ liệu sử dụng và hiệu năng để giúp chúng tôi cải thiện trò chơi.
       </p>
 
       <h3>A. Dữ Liệu Tài Khoản &amp; Xác Thực</h3>
@@ -94,16 +94,20 @@
 
       <h3>E. Lưu Trữ Cục Bộ Trên Thiết Bị</h3>
       <ul>
-        <li><strong>Phiên đăng nhập &amp; Tùy chọn:</strong> Token truy cập JWT ngắn hạn, token làm mới có thể thu hồi, địa chỉ máy chủ kết nối, trạng thái âm thanh, bật/tắt tự động ngắm và ngôn ngữ hiển thị (Tiếng Việt / Tiếng Anh) được lưu trong vùng nhớ riêng (sandbox) của ứng dụng trên máy bạn (thư mục <code>KaPooomClean</code>).</li>
+        <li><strong>Phiên đăng nhập &amp; Tùy chọn:</strong> Token truy cập JWT ngắn hạn, token làm mới có thể thu hồi, địa chỉ máy chủ kết nối, trạng thái âm thanh, bật/tắt tự động ngắm và ngôn ngữ hiển thị (Tiếng Việt / Tiếng Anh) được lưu trong vùng nhớ riêng (sandbox) của ứng dụng trên máy bạn (thư mục <code>KaPooomClean</code>). Thiết bị lưu phiên bản ứng dụng đã chạy để nhận biết bản cập nhật.</li>
       </ul>
 
+      <h3 id="analytics">F. Phân tích trò chơi (PostHog)</h3>
+      <p>Từ bản 1.0.1, phân tích hoạt động tự động khi mở trò chơi trên Android hoặc iOS. Trò chơi không có công tắc tắt phân tích. Nếu bạn muốn phản đối việc xử lý này hoặc gửi yêu cầu về dữ liệu, hãy liên hệ qua email quyền riêng tư ở trên.</p>
+      <p>KaPooom gửi sự kiện theo lô đến PostHog tại <code>https://ui-analyze.madcodelab.cloud</code> để đánh giá tính năng, tìm nguyên nhân trận đấu bị trễ và thao tác thất bại. Dữ liệu gồm lần mở, cập nhật, đưa ứng dụng về nền, màn hình đã xem, kết quả thao tác tài khoản, tương tác với menu, bạn bè, cửa hàng, gói đã chọn và kết quả xác minh mua hàng, ải, chế độ, thời lượng và kết quả trận, thay đổi kết nối, thời gian phản hồi, độ trễ, phiên bản game, hệ điều hành và thời điểm.</p>
+      <p>Mỗi lần mở game, trò chơi tạo mã phiên ngẫu nhiên. Dịch vụ nhận địa chỉ IP cần cho kết nối. Chúng tôi tắt định vị qua IP và tạo hồ sơ cá nhân. Sự kiện phân tích không chứa bản ghi màn hình, tên, email, mã người chơi, mã thiết bị khách, mật khẩu, liên kết đăng nhập, mã truy cập, mã giao dịch hay biên lai.</p>
       <h2>3. Dữ Liệu KHÔNG Thu Thập &amp; Quyền Thiết Bị</h2>
       <div class="callout success">
-        <p><strong>Tối giản quyền tối đa:</strong> Trên Android, KaPooom chỉ yêu cầu <code>android.permission.INTERNET</code> và <code>android.permission.ACCESS_NETWORK_STATE</code>. Trên iOS, ứng dụng không yêu cầu bất kỳ quyền phần cứng nhạy cảm hoặc quyền theo dõi nào.</p>
+        <p>Trò chơi sử dụng Internet và trạng thái mạng để kết nối với máy chủ, dịch vụ mua hàng và gửi dữ liệu phân tích. Phân tích không yêu cầu thêm quyền thiết bị.</p>
         <p>Ứng dụng <strong>KHÔNG</strong> xin quyền và không bao giờ thu thập dữ liệu từ <strong>Camera, Micro, Thư viện ảnh, Danh bạ, Tin nhắn SMS/Cuộc gọi, Lịch, Cảm biến sức khỏe hoặc Vị trí GPS chính xác</strong>.</p>
       </div>
       <ul>
-        <li><strong>Không quảng cáo bên thứ ba &amp; Không theo dõi hành vi:</strong> KaPooom <strong>không</strong> tích hợp SDK quảng cáo (như AdMob hay Appodeal), <strong>không</strong> tích hợp SDK phân tích hành vi hay theo dõi lỗi bên thứ ba, <strong>không</strong> theo dõi xuyên ứng dụng (không dùng IDFA/GAID cho quảng cáo) và <strong>không</strong> bán dữ liệu cá nhân cho bất kỳ bên môi giới nào.</li>
+        <li>Chúng tôi không dùng mạng quảng cáo hay mã quảng cáo, không bán dữ liệu phân tích và không theo dõi bạn qua ứng dụng hoặc trang web của công ty khác.</li>
         <li><strong>Không gửi thư tiếp thị ngoài ý muốn:</strong> Địa chỉ email chỉ dùng cho đăng nhập, xác minh tài khoản, khôi phục mật khẩu và thông báo dịch vụ quan trọng.</li>
       </ul>
 
@@ -113,7 +117,7 @@
         <li><strong>Thực hiện hợp đồng (GDPR Điều 6(1)(b)):</strong> Vận hành tài khoản, trận đấu trực tuyến, đồng bộ tiến trình, danh sách bạn bè và xác minh giao dịch IAP.</li>
         <li><strong>Lợi ích hợp pháp (GDPR Điều 6(1)(f)):</strong> Giới hạn tốc độ truy cập IP tạm thời, chống gian lận, toàn vẹn sổ cái tiền tệ và bảo vệ an ninh máy chủ.</li>
         <li><strong>Nghĩa vụ pháp lý (GDPR Điều 6(1)(c)):</strong> Lưu trữ hồ sơ đối soát giao dịch ẩn danh tối thiểu theo yêu cầu thuế, kế toán hoặc chống gian lận tài chính.</li>
-        <li><strong>Sự đồng ý (GDPR Điều 6(1)(a)):</strong> Khi bạn chủ động liên kết Email hoặc tài khoản OAuth bên thứ ba; bạn có thể dừng sử dụng hoặc yêu cầu xóa bất cứ lúc nào.</li>
+        <li>Chúng tôi xử lý dữ liệu phân tích để đánh giá tính năng và độ ổn định của game trên cơ sở lợi ích hợp pháp khi pháp luật cho phép. Bạn có thể phản đối theo mục 10. Liên kết email hoặc nhà cung cấp đăng nhập khác là tùy chọn.</li>
       </ul>
 
       <h2>5. Tóm Tắt Google Play Data Safety &amp; Apple App Privacy</h2>
@@ -139,6 +143,10 @@
           <td><strong>Xử lý tạm thời &bull; Không chia sẻ.</strong> Dùng cho giới hạn truy cập API, kết nối WebSocket/trận đấu và giám sát tình trạng máy chủ.</td>
         </tr>
         <tr>
+          <th>Phân tích không gắn tài khoản</th>
+          <td>Tương tác trong ứng dụng, hoạt động chơi, luồng mua hàng và hiệu năng. Tự động thu thập để phân tích. Không gắn tài khoản game hay dùng để quảng cáo.</td>
+        </tr>
+        <tr>
           <th>Vị trí, Danh bạ, Ảnh, Micro &amp; Theo dõi QC</th>
           <td><strong>Không thu thập.</strong> Không truy cập GPS, camera, micro, thư viện ảnh, danh bạ hay mã theo dõi IDFA/GAID.</td>
         </tr>
@@ -161,6 +169,7 @@
         Chúng tôi <strong>không</strong> bán, cho thuê hoặc trao đổi dữ liệu cá nhân của bạn. Dữ liệu hạn chế chỉ được xử lý bởi các nhà cung cấp hạ tầng thiết yếu dưới ràng buộc bảo mật nghiêm ngặt:
       </p>
       <ul>
+        <li><strong>Phân tích PostHog.</strong> MadCodeLab vận hành điểm tiếp nhận. Nhà cung cấp máy chủ và mạng xử lý lưu lượng cần thiết để truyền sự kiện qua HTTPS.</li>
         <li><strong>Hạ tầng Máy chủ Đám mây, Cơ sở dữ liệu &amp; Email:</strong> Vận hành máy chủ game Go, PostgreSQL, Redis và hệ thống gửi email SMTP xác thực tự động (từ <code>support@madcodelab.com</code>).</li>
         <li><strong>Nền tảng Cửa hàng &amp; Đăng nhập (Google LLC, Apple Inc. và Meta Platforms Inc. nếu bạn dùng đăng nhập Facebook):</strong> Xử lý phân phối ứng dụng, xác minh giao dịch IAP (Google Play Billing / Apple StoreKit 2) và xác thực token OAuth tùy chọn theo chính sách quyền riêng tư riêng của từng bên.</li>
         <li><strong>Yêu cầu pháp lý bắt buộc:</strong> Chỉ tiết lộ khi có lệnh tòa, trát yêu cầu hợp pháp của cơ quan chức năng hoặc khi cần bảo vệ an toàn người dùng, an ninh hệ thống hay quyền lợi hợp pháp.</li>
@@ -177,6 +186,7 @@
       </ul>
 
       <h2 id="account-deletion">9. Thời Hạn Lưu Trữ &amp; Quyền Xóa Tài Khoản</h2>
+      <p>Chúng tôi chỉ giữ sự kiện trong thời gian cần để tìm nguyên nhân lỗi hiệu năng và đánh giá cải tiến trò chơi. Hàng đợi trong bộ nhớ bị xóa khi ứng dụng kết thúc. Dữ liệu đã nhận không tự bị xóa khi bạn gỡ ứng dụng. Mã phiên ngẫu nhiên tách riêng khỏi tài khoản nên thông tin tài khoản có thể không đủ để tìm lại sự kiện cũ. Bạn có thể gửi thắc mắc tới email quyền riêng tư ở trên.</p>
       <p>
         Chúng tôi lưu giữ dữ liệu tài khoản và tiến trình trong suốt thời gian tài khoản còn hoạt động. Tuân thủ <strong>Chính sách Xóa tài khoản của Google Play</strong> và <strong>Apple Guideline 5.1.1(v)</strong>, bạn có thể yêu cầu xóa vĩnh viễn tài khoản KaPooom và dữ liệu cá nhân bất kỳ lúc nào mà không cần cài lại ứng dụng:
       </p>
