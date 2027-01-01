@@ -90,6 +90,7 @@
       <ul>
         <li><strong>Siêu dữ liệu kết nối &amp; Giới hạn tốc độ:</strong> Khi kết nối tới <code>api-kapooom.madcodelab.cloud</code>, máy chủ xử lý tạm thời địa chỉ IP của bạn để giới hạn tần suất gọi API, chống dò mật khẩu, phòng chống DDoS, bảo vệ phiên WebSocket và vận hành luồng trận đấu thời gian thực.</li>
         <li><strong>Chỉ số vận hành hệ thống:</strong> Số liệu tổng hợp về độ trễ và tình trạng máy chủ (đã loại bỏ mật khẩu/token) dùng để duy trì sự ổn định trận đấu và sửa lỗi kỹ thuật.</li>
+        <li>Game có thể giữ tối đa 32 báo cáo lỗi trên thiết bị. Khi có phiên đăng nhập, game gửi loại lỗi, tên màn hình và số dòng mã tới máy chủ bằng kết nối có xác thực để chẩn đoán sự cố. Game loại bỏ nội dung lỗi và dấu vết ngăn xếp trước khi gửi.</li>
       </ul>
 
       <h3>E. Lưu Trữ Cục Bộ Trên Thiết Bị</h3>
@@ -140,7 +141,7 @@
         </tr>
         <tr>
           <th>Địa chỉ IP &amp; Chẩn đoán</th>
-          <td><strong>Xử lý tạm thời &bull; Không chia sẻ.</strong> Dùng cho giới hạn truy cập API, kết nối WebSocket/trận đấu và giám sát tình trạng máy chủ.</td>
+          <td>Máy chủ xử lý tạm thời IP để bảo vệ kết nối. Báo cáo lỗi dùng để sửa sự cố. Cảnh báo gửi đến đội hỗ trợ được lọc như mô tả bên dưới.</td>
         </tr>
         <tr>
           <th>Phân tích không gắn tài khoản</th>
@@ -170,6 +171,7 @@
       </p>
       <ul>
         <li><strong>Phân tích PostHog.</strong> MadCodeLab vận hành điểm tiếp nhận. Nhà cung cấp máy chủ và mạng xử lý lưu lượng cần thiết để truyền sự kiện qua HTTPS.</li>
+        <li>Máy chủ có thể gửi cảnh báo vận hành qua Telegram cho đội hỗ trợ về lỗi kỹ thuật, đăng ký, đăng nhập và kết quả xác minh mua hàng. Cảnh báo có thể ghi loại sự kiện, phương thức đăng nhập, mã gói hoặc thông tin lỗi đã lọc. Chúng không chứa tên, email, mã tài khoản, mã giao dịch, biên lai hoặc thông tin đăng nhập của bạn.</li>
         <li><strong>Hạ tầng Máy chủ Đám mây, Cơ sở dữ liệu &amp; Email:</strong> Vận hành máy chủ game Go, PostgreSQL, Redis và hệ thống gửi email SMTP xác thực tự động (từ <code>support@madcodelab.com</code>).</li>
         <li><strong>Nền tảng Cửa hàng &amp; Đăng nhập (Google LLC, Apple Inc. và Meta Platforms Inc. nếu bạn dùng đăng nhập Facebook):</strong> Xử lý phân phối ứng dụng, xác minh giao dịch IAP (Google Play Billing / Apple StoreKit 2) và xác thực token OAuth tùy chọn theo chính sách quyền riêng tư riêng của từng bên.</li>
         <li><strong>Yêu cầu pháp lý bắt buộc:</strong> Chỉ tiết lộ khi có lệnh tòa, trát yêu cầu hợp pháp của cơ quan chức năng hoặc khi cần bảo vệ an toàn người dùng, an ninh hệ thống hay quyền lợi hợp pháp.</li>
