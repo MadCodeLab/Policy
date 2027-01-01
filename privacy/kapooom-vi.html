@@ -74,7 +74,8 @@
         <li><strong>Đội hình Xe tăng &amp; Trang bị:</strong> Danh sách xe tăng đã mở khóa (trong bộ 36 xe tăng), cấp độ, bậc nâng cấp, mảnh xe tăng, kinh nghiệm tinh thông, trang phục, Hào quang (Halo), Tinh thể (Crystal), Trợ thủ (Helper), Công nghệ (Tech) và đội hình Chiến dịch.</li>
         <li><strong>Kinh tế &amp; Sổ cái Tiền tệ:</strong> Số dư tiền tệ ảo (Vàng, Tinh thể Lõi, Mảnh Vạn Năng), sổ cái biến động tiền tệ nguyên tử (kèm khóa chống trùng lặp <code>idempotency_key</code>), giới hạn mua hàng ngày/tuần/trọn đời, lịch sử mở rương, Battle Pass (Miễn phí &amp; Elite), mốc Mùa giải, Nhiệm vụ và Hộp thư trong game.</li>
         <li><strong>Ghép trận, Xếp hạng &amp; Chiến dịch:</strong> Điểm ELO, hạng Mùa giải, tiến trình vượt ải Chiến dịch, năng lượng, lịch sử đấu và thứ hạng trên Bảng xếp hạng.</li>
-        <li><strong>Dữ liệu Bạn bè:</strong> Các lời mời kết bạn (đang chờ, đã chấp nhận, đã từ chối) và quan hệ bạn bè giữa các <code>player_id</code>.</li>
+        <li><strong>Bạn bè trong game.</strong> Máy chủ lưu lời mời kết bạn và quan hệ giữa các mã người chơi để bạn quản lý danh sách bạn bè trong KaPooom. Apple xếp các quan hệ này vào mục Contacts. Game không đọc danh bạ điện thoại.</li>
+        <li><strong>Hoạt động tài khoản.</strong> Máy chủ lưu các thao tác như nhận thưởng và đọc thư trong game theo mã người chơi để đồng bộ tiến độ giữa các thiết bị. Các sự kiện phân tích riêng ở mục F không chứa mã người chơi.</li>
       </ul>
 
       <h3>C. Xác Minh Mua Hàng Trong Ứng Dụng (IAP)</h3>
@@ -148,7 +149,7 @@
           <td>Tương tác trong ứng dụng, hoạt động chơi, luồng mua hàng và hiệu năng. Tự động thu thập để phân tích. Không gắn tài khoản game hay dùng để quảng cáo.</td>
         </tr>
         <tr>
-          <th>Vị trí, Danh bạ, Ảnh, Micro &amp; Theo dõi QC</th>
+          <th>Vị trí, Danh bạ điện thoại, Ảnh, Micro &amp; Theo dõi QC</th>
           <td><strong>Không thu thập.</strong> Không truy cập GPS, camera, micro, thư viện ảnh, danh bạ hay mã theo dõi IDFA/GAID.</td>
         </tr>
       </table>
