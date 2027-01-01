@@ -95,12 +95,12 @@
 
       <h3>E. Local On-Device Storage</h3>
       <ul>
-        <li><strong>Session Credentials &amp; Settings:</strong> Your signed JWT access token, revocable refresh token, selected server URL, audio/mute preference, auto-aim preference, and language choice (English or Vietnamese) are stored inside the operating system's private application sandbox on your device (<code>KaPooomClean</code> custom user directory). The last app version used is stored locally on this device to detect updates.</li>
+        <li>From version 1.0.1 on Android and iOS, the game encrypts the guest identifier and session file on your device. The session file may contain a revocable refresh token, player ID, sign-in provider, last email address and server. Android Keystore or iOS Keychain protects the encryption key. The short-lived access token stays in memory. Your device also stores sound, auto-aim and language preferences and the last app version used.</li>
       </ul>
 
       <h3 id="analytics">F. Game analytics (PostHog)</h3>
       <p>Starting with version 1.0.1, analytics runs automatically when you open the game on Android or iOS. There is no in-game switch. To object to processing or make a privacy request, contact the privacy email above.</p>
-      <p>KaPooom sends batches of events to PostHog at <code>https://ui-analyze.madcodelab.cloud</code>. We use them to understand which features work well and diagnose slow matches and failed actions. They include app opens, updates and backgrounding, screens viewed, account action outcomes, menu, social and shop interactions, product selected and purchase verification outcome, campaign stage, battle mode, duration and result, connection changes, response times, latency, app version, operating system and timestamps.</p>
+      <p>KaPooom sends batches of events to PostHog at <code>https://ui-analyze.madcodelab.cloud</code>. We use them to understand which features work well and diagnose slow matches and failed actions. They include app opens, updates and backgrounding, screens viewed, account action outcomes, menu, social and shop interactions, product selected and purchase verification outcome, campaign stage, battle mode, duration, result and combat statistics, connection changes, response times, latency, app version, operating system and timestamps.</p>
       <p>We generate a random session ID each time the game starts. The service receives the IP address needed for the network connection. We request no IP geolocation or person profiles. No session recording, personal names, emails, player IDs, guest device IDs, passwords, sign-in links, access tokens, transaction IDs or receipts are included in analytics events.</p>
       <h2>3. Information We Do NOT Collect &amp; Device Permissions</h2>
       <div class="callout success">

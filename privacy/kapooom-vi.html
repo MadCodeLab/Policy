@@ -95,13 +95,13 @@
 
       <h3>E. Lưu Trữ Cục Bộ Trên Thiết Bị</h3>
       <ul>
-        <li><strong>Phiên đăng nhập &amp; Tùy chọn:</strong> Token truy cập JWT ngắn hạn, token làm mới có thể thu hồi, địa chỉ máy chủ kết nối, trạng thái âm thanh, bật/tắt tự động ngắm và ngôn ngữ hiển thị (Tiếng Việt / Tiếng Anh) được lưu trong vùng nhớ riêng (sandbox) của ứng dụng trên máy bạn (thư mục <code>KaPooomClean</code>). Thiết bị lưu phiên bản ứng dụng đã chạy để nhận biết bản cập nhật.</li>
+        <li>Từ phiên bản 1.0.1 trên Android và iOS, game mã hóa mã định danh khách và tệp phiên đăng nhập khi lưu trên máy. Tệp phiên có thể chứa mã làm mới có thể thu hồi, mã người chơi, nhà cung cấp đăng nhập, địa chỉ email đã dùng và máy chủ. Khóa do Android Keystore hoặc iOS Keychain bảo vệ. Mã truy cập ngắn hạn chỉ ở trong bộ nhớ. Thiết bị cũng lưu tùy chọn âm thanh, tự động ngắm, ngôn ngữ và phiên bản đã chạy.</li>
       </ul>
 
       <h3 id="analytics">F. Phân tích trò chơi (PostHog)</h3>
       <p>Từ bản 1.0.1, phân tích hoạt động tự động khi mở trò chơi trên Android hoặc iOS. Trò chơi không có công tắc tắt phân tích. Nếu bạn muốn phản đối việc xử lý này hoặc gửi yêu cầu về dữ liệu, hãy liên hệ qua email quyền riêng tư ở trên.</p>
-      <p>KaPooom gửi sự kiện theo lô đến PostHog tại <code>https://ui-analyze.madcodelab.cloud</code> để đánh giá tính năng, tìm nguyên nhân trận đấu bị trễ và thao tác thất bại. Dữ liệu gồm lần mở, cập nhật, đưa ứng dụng về nền, màn hình đã xem, kết quả thao tác tài khoản, tương tác với menu, bạn bè, cửa hàng, gói đã chọn và kết quả xác minh mua hàng, ải, chế độ, thời lượng và kết quả trận, thay đổi kết nối, thời gian phản hồi, độ trễ, phiên bản game, hệ điều hành và thời điểm.</p>
-      <p>Mỗi lần mở game, trò chơi tạo mã phiên ngẫu nhiên. Dịch vụ nhận địa chỉ IP cần cho kết nối. Chúng tôi tắt định vị qua IP và tạo hồ sơ cá nhân. Sự kiện phân tích không chứa bản ghi màn hình, tên, email, mã người chơi, mã thiết bị khách, mật khẩu, liên kết đăng nhập, mã truy cập, mã giao dịch hay biên lai.</p>
+      <p>KaPooom gửi sự kiện theo lô đến PostHog tại <code>https://ui-analyze.madcodelab.cloud</code> để đánh giá tính năng, tìm nguyên nhân trận đấu bị trễ và thao tác thất bại. Dữ liệu gồm lần mở, cập nhật, đưa ứng dụng về nền, màn hình đã xem, kết quả thao tác tài khoản, tương tác với menu, bạn bè, cửa hàng, gói đã chọn và kết quả xác minh mua hàng, ải, chế độ, thời lượng, kết quả và thống kê chiến đấu, thay đổi kết nối, thời gian phản hồi, độ trễ, phiên bản game, hệ điều hành và thời điểm.</p>
+      <p>Mỗi lần mở game, trò chơi tạo mã phiên ngẫu nhiên. Dịch vụ nhận địa chỉ IP cần cho kết nối. Game yêu cầu PostHog không suy đoán vị trí từ IP và không tạo hồ sơ cá nhân. Sự kiện phân tích không chứa bản ghi màn hình, tên, email, mã người chơi, mã thiết bị khách, mật khẩu, liên kết đăng nhập, mã truy cập, mã giao dịch hay biên lai.</p>
       <h2>3. Dữ Liệu KHÔNG Thu Thập &amp; Quyền Thiết Bị</h2>
       <div class="callout success">
         <p>Trò chơi sử dụng Internet và trạng thái mạng để kết nối với máy chủ, dịch vụ mua hàng và gửi dữ liệu phân tích. Phân tích không yêu cầu thêm quyền thiết bị.</p>
