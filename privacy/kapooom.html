@@ -90,6 +90,7 @@
       <ul>
         <li><strong>Connection Metadata &amp; Rate Limiting:</strong> When communicating with <code>api-kapooom.madcodelab.cloud</code>, our server processes your IP address transiently for authentication rate limiting, brute-force protection, DDoS mitigation, WebSocket session security, and real-time match transport.</li>
         <li><strong>Operational Metrics:</strong> Aggregated server health and latency metrics (excluding passwords and tokens) help us maintain match stability and fix bugs.</li>
+        <li>The game may keep up to 32 error reports on your device. During a signed-in session, it sends the error category, screen name and source line number to our server over an authenticated connection to help us diagnose faults. The report excludes error messages and stack traces.</li>
       </ul>
 
       <h3>E. Local On-Device Storage</h3>
@@ -141,7 +142,7 @@
         </tr>
         <tr>
           <th>IP Address &amp; Diagnostics</th>
-          <td><strong>Processed Ephemerally &bull; Not Shared.</strong> Used for API rate limiting, WebSocket/match connectivity, and server health monitoring.</td>
+          <td>The server processes IP addresses transiently to protect connections. We use error reports to fix faults and filter operational alerts as explained below.</td>
         </tr>
         <tr>
           <th>Analytics without account IDs</th>
@@ -171,6 +172,7 @@
       </p>
       <ul>
         <li><strong>PostHog analytics.</strong> MadCodeLab operates the collection endpoint. Our hosting and network providers process the traffic needed to deliver events over HTTPS.</li>
+        <li>Our server may send operational alerts to the support team via Telegram about errors, registrations, sign-ins and purchase verification results. Alerts can include an event category, sign-in method, product code or filtered diagnostic details. They exclude names, emails, account or transaction IDs, receipts and credentials.</li>
         <li><strong>Cloud Hosting, Database &amp; Email Relay Infrastructure:</strong> Hosts the authoritative Go game server, PostgreSQL database, Redis cache, and transactional SMTP email service (sending verification links and OTP codes from <code>support@madcodelab.com</code>).</li>
         <li><strong>Platform Store &amp; Sign-In Operators (Google LLC, Apple Inc., and — if used — Meta Platforms Inc.):</strong> Handle app distribution, native In-App Purchase verification (Google Play Billing / Apple StoreKit 2), and optional OAuth identity token validation under their respective privacy policies.</li>
         <li><strong>Legal Disclosures:</strong> We may disclose information only when legally compelled by a valid court order or lawful government request, or when necessary to protect player safety, infrastructure integrity, or legal rights.</li>
